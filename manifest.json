@@ -1,0 +1,10 @@
+{
+  "api": 2,
+  "title": "Now playing",
+  "placement": {
+    "x": "right",
+    "y": "top"
+  },
+  "order": 90,
+  "size": "content"
+}

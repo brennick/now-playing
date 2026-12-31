@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="820" height="340" viewBox="0 0 820 340" role="img" aria-labelledby="title desc">
+  <title id="title">Now playing with three visualizer styles</title>
+  <desc id="desc">An illustrated sunset cover for a fictional track, Last Light. At 1:26 of 3:42 a ribbon crosses the panel. Beside it are previews of the ribbon, spectrum bars and oscilloscope trace.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#343665"/><stop offset=".53" stop-color="#a06e9d"/><stop offset=".84" stop-color="#ff9d81"/><stop offset="1" stop-color="#ffcb96"/>
+    </linearGradient>
+    <linearGradient id="shade">
+      <stop stop-color="#171b42" stop-opacity="0"/><stop offset=".65" stop-color="#13162e" stop-opacity=".97"/><stop offset="1" stop-color="#101327"/>
+    </linearGradient>
+    <linearGradient id="ink" x2="0" y2="1">
+      <stop stop-color="#25263e"/><stop offset="1" stop-color="#16182b"/>
+    </linearGradient>
+    <linearGradient id="light">
+      <stop stop-color="#cab1ff"/><stop offset=".5" stop-color="#a197ff"/><stop offset="1" stop-color="#8edfff"/>
+    </linearGradient>
+    <linearGradient id="sunset" x2="0" y2="1">
+      <stop stop-color="#704083"/><stop offset=".44" stop-color="#f58180"/><stop offset=".65" stop-color="#ffc384"/><stop offset="1" stop-color="#503162"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="820" height="340" rx="20"/></clipPath>
+    <clipPath id="cover"><rect width="84" height="84" rx="9"/></clipPath>
+    <g id="ribbon" stroke="url(#light)" fill="none" stroke-width="1.3">
+      <path opacity="0.50" d="M0 19C20 17 40 13 60 9C80 6 100 4 120 5C140 7 160 13 180 19C200 25 220 31 240 33C260 36 280 34 300 31C320 28 340 24 360 22"/>
+      <path opacity="0.28" d="M0 18C20 16 40 12 60 10C80 7 100 5 120 7C140 9 160 14 180 20C200 25 220 31 240 33C260 35 280 33 300 30C320 27 340 24 360 22"/>
+      <path opacity="0.29" d="M0 17C20 15 40 12 60 10C80 8 100 7 120 9C140 11 160 16 180 21C200 26 220 30 240 32C260 33 280 32 300 29C320 27 340 23 360 21"/>
+      <path opacity="0.31" d="M0 16C20 15 40 12 60 10C80 9 100 9 120 11C140 13 160 18 180 22C200 26 220 30 240 31C260 32 280 31 300 28C320 26 340 23 360 21"/>
+      <path opacity="0.34" d="M0 15C20 14 40 12 60 11C80 10 100 10 120 13C140 15 160 19 180 23C200 27 220 30 240 31C260 31 280 30 300 27C320 25 340 23 360 21"/>
+      <path opacity="0.37" d="M0 14C20 13 40 11 60 11C80 11 100 12 120 15C140 17 160 21 180 24C200 27 220 30 240 30C260 30 280 29 300 27C320 24 340 22 360 21"/>
+      <path opacity="0.41" d="M0 13C20 12 40 11 60 12C80 12 100 14 120 17C140 19 160 23 180 25C200 28 220 29 240 29C260 29 280 27 300 26C320 24 340 22 360 20"/>
+      <path opacity="0.46" d="M0 13C20 11 40 11 60 12C80 13 100 15 120 18C140 21 160 25 180 26C200 28 220 29 240 29C260 28 280 26 300 25C320 23 340 21 360 20"/>
+      <path opacity="0.52" d="M0 12C20 10 40 11 60 12C80 14 100 17 120 20C140 23 160 26 180 28C200 29 220 29 240 28C260 27 280 25 300 24C320 22 340 21 360 20"/>
+      <path opacity="0.58" d="M0 11C20 10 40 10 60 13C80 15 100 19 120 22C140 25 160 28 180 29C200 29 220 29 240 27C260 26 280 24 300 23C320 21 340 20 360 19"/>
+      <path opacity="0.65" d="M0 10C20 9 40 10 60 13C80 16 100 20 120 24C140 27 160 30 180 30C200 30 220 28 240 27C260 25 280 23 300 22C320 21 340 20 360 19"/>
+      <path opacity="0.72" d="M0 9C20 8 40 10 60 13C80 17 100 22 120 26C140 29 160 31 180 31C200 30 220 28 240 26C260 24 280 22 300 21C320 20 340 20 360 19"/>
+      <path opacity="0.81" d="M0 8C20 7 40 9 60 14C80 18 100 24 120 28C140 31 160 33 180 32C200 31 220 28 240 25C260 22 280 21 300 20C320 19 340 19 360 18"/>
+      <path opacity="0.90" d="M0 7C20 6 40 9 60 14C80 19 100 25 120 29C140 33 160 35 180 33C200 31 220 28 240 25C260 21 280 19 300 19C320 18 340 19 360 18"/>
+      <path opacity="1.00" d="M0 6C20 5 40 9 60 15C80 20 100 27 120 31C140 35 160 36 180 34C200 32 220 27 240 24C260 20 280 18 300 18C320 18 340 18 360 18"/>
+    </g>
+    <path id="trace" d="M0 20L2 20L4 20L6 20L8 20L10 20L12 20L14 20L16 20L18 20L20 21L22 21L24 21L26 22L28 23L30 24L32 24L34 25L36 25L38 26L40 26L42 26L44 26L46 25L48 25L50 24L52 23L54 21L56 20L58 18L60 17L62 16L64 14L66 13L68 13L70 12L72 12L74 12L76 12L78 13L80 13L82 14L84 14L86 14L88 15L90 15L92 16L94 17L96 18L98 18L100 19L102 18L104 18L106 17L108 17L110 16L112 16L114 17L116 18L118 19L120 20L122 20L124 20L126 20L128 19L130 19L132 20L134 21L136 23L138 25L140 26L142 27L144 28L146 27L148 26L150 25L152 24L154 24L156 25L158 26L160 27L162 28L164 28L166 27L168 26L170 24L172 22L174 21L176 21L178 21L180 22L182 23L184 23L186 23L188 22L190 20L192 18L194 17L196 16L198 16L200 16L202 16L204 17L206 17L208 17L210 16L212 16L214 15L216 14L218 14L220 15L222 15L224 16L226 17L228 17L230 17L232 17L234 18L236 18L238 18L240 18L242 19L244 19L246 19L248 20L250 20L252 20L254 20L256 20L258 20L260 20"/>
+  </defs>
+  <g clip-path="url(#frame)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" fill="#f7f7ff">
+    <rect width="820" height="340" fill="url(#sky)"/>
+    <path fill="#976487" d="M0 260 90 228 173 255 221 238 262 251 344 217 470 266 650 270V340H0Z"/>
+    <path fill="#634773" d="M0 251 69 282 102 275 170 296 221 281 275 292 326 267 352 269 441 238 710 245V340H0Z"/>
+    <path fill="#322c54" d="M0 278 49 285 90 305 120 306 203 330 268 327 341 304 381 301 488 269 790 317V340H0Z"/>
+    <path fill="#1b1c39" d="M0 305 30 311 94 340H0ZM292 340 393 314 486 308 581 290 820 320V340Z"/>
+    <rect width="820" height="340" fill="url(#shade)"/>
+    <path d="M37 70h2m7-40h2m44-12h1m60 18h2m88-11h1m64 12h2m83-18h2m80 55h2m-12 79h1M24 164h1m412-132h1" stroke="white" stroke-opacity=".6" stroke-linecap="round"/>
+    <g transform="translate(54 47)">
+      <rect width="409" height="246" y="9" rx="21" fill="#18152e" opacity=".25"/>
+      <rect width="409" height="246" rx="21" fill="url(#ink)" stroke="#ffffff" stroke-opacity=".23"/>
+      <g transform="translate(25 24)" clip-path="url(#cover)">
+        <rect width="84" height="84" fill="url(#sunset)"/>
+        <circle cx="51" cy="37" r="19" fill="#ffb991" opacity=".27"/>
+        <circle cx="51" cy="37" r="15" fill="#fff0b5"/>
+        <path fill="#9a4c7c" d="M0 32 12 34 25 44 37 43 52 51H0ZM84 35 76 39 62 43 57 46 46 51H84Z"/>
+        <path fill="#623669" d="M0 39 16 42 24 47 32 48 39 52H0ZM84 41 70 47 63 47 54 52H84Z"/>
+        <path stroke="#ffdf9b" opacity=".9" d="M39 52h24m-19 3h14m-17 2h16m-11 3h14m-16 3h9m-5 4h6m-7 3h3"/>
+        <path fill="#322249" d="M0 45 12 49 19 55 31 58 36 62 0 64ZM84 54 68 59 63 63 58 65 84 65Z"/>
+        <path fill="#191935" d="M0 57 10 60 29 66 37 73 50 79 63 75 69 70 84 66V84H0Z"/>
+        <path stroke="#fff1df" stroke-linecap="round" d="M17 27h1m10-12h1m13-6h.5m29 14h.5"/>
+      </g>
+      <text x="127" y="48" font-weight="600" font-size="25">Last Light</text>
+      <text x="127" y="76" font-size="20" fill="#deddf0">Silver Inlet</text>
+      <text x="127" y="101" font-size="18" fill="#b6b5ce">The Long Way West</text>
+      <use xlink:href="#ribbon" transform="translate(25 121) scale(1 1.17)"/>
+      <rect x="25" y="181" width="359" height="5" rx="2.5" fill="#414158"/>
+      <rect x="25" y="181" width="139" height="5" rx="2.5" fill="#aca2ff"/>
+      <circle cx="31" cy="214" r="5" fill="#76e2af"/>
+      <text x="45" y="220" font-size="18" fill="#dfdef1">Playing</text>
+      <text x="336" y="220" text-anchor="end" font-family="ui-monospace, monospace" font-size="17">1:26<tspan fill="#b6b5ce"> / 3:42</tspan></text>
+      <path d="M362 214h.1m9 0h.1m9 0h.1" stroke="#deddf0" stroke-width="4.5" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(509 0)" font-size="19" font-weight="500">
+      <text y="67">Flowing ribbon</text>
+      <use xlink:href="#ribbon" transform="translate(0 79) scale(.73 .89)"/>
+      <text y="155">Spectrum bars</text>
+      <g transform="translate(0 162)">
+        <path d="M5 40v-12M17 40v-20M29 40v-20M41 40v-20M53 40v-16M65 40v-16M77 40v-12M89 40v-16M101 40v-20M113 40v-8M125 40v-20M137 40v-12M149 40v-8M161 40v-8M173 40v-8M185 40v-12M197 40v-16M209 40v-12M221 40v-12M233 40v-16M245 40v-8M257 40v-8" stroke="url(#light)" stroke-width="9" stroke-dasharray="3 1"/>
+        <path d="M1 19h9M13 19h9M25 15h9M37 19h9M49 23h9M61 19h9M73 23h9M85 15h9M97 15h9M109 11h9M121 15h9M133 23h9M145 19h9M157 31h9M169 31h9M181 23h9M193 23h9M205 23h9M217 27h9M229 19h9M241 23h9M253 27h9" stroke="#f6eaff" stroke-width="2"/>
+      </g>
+      <text y="247">Oscilloscope trace</text>
+      <g transform="translate(0 257)" fill="none" stroke="#9bdcff" stroke-linejoin="round">
+        <path d="M0 20H260" stroke-opacity=".35" stroke-dasharray="2 6"/>
+        <use xlink:href="#trace" stroke-width="8" opacity=".09"/>
+        <use xlink:href="#trace" stroke-width="4" opacity=".2"/>
+        <use xlink:href="#trace" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+</svg>
