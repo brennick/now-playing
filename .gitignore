@@ -1,0 +1,4 @@
+# Rebuild the native helpers locally instead of distributing app bundles.
+helper/*.app
+sound/*.app
+.DS_Store
