@@ -1,0 +1,3 @@
+# Built on this Mac by helper/build.sh and sound/build.sh; macOS ties each permission to the exact build.
+helper/*.app
+sound/*.app
